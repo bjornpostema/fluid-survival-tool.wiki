@@ -8,12 +8,12 @@
 `> uname -a`
   * Make the file executable if that is not the case. Go to the directory of the executable binary file in your terminal and type:
 `> sudo chmod +x ./HPnG`.
-  * Download the most recent executable file from the download tab http://code.google.com/p/fluid-survival-tool/downloads/list or compile your code from the source in the SVN from http://code.google.com/p/fluid-survival-tool/source/checkout .
-  * Please report all the bugs, desired features or unexpected behaviour you encounter by creating an new issue http://code.google.com/p/fluid-survival-tool/issues/list .
+  * Download the most recent executable file from the bin folder https://github.com/bjornpostema/fluid-survival-tool/tree/master/bin or compile your code from the source from https://github.com/bjornpostema/fluid-survival-tool.git.
+  * Please report all the bugs, desired features or unexpected behaviour you encounter by creating an new issue https://github.com/bjornpostema/fluid-survival-tool/issues.
 
 ## Models
 
-  * Obtain a model from the downloads http://code.google.com/p/fluid-survival-tool/downloads/list or from the SVN http://code.google.com/p/fluid-survival-tool/source/checkout.
+  * Obtain a model from the model folder https://github.com/bjornpostema/fluid-survival-tool/tree/master/models.
   * Each model file describes the places, transitions and arcs of the HPnGs. Above the example models you can find a description of the syntax for each of these. Before understanding the syntax knowledge of the definitions and limitations of HPnGs is required.
 
 ## Execution
